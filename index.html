@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecrutyJet — O talento certo faz qualquer negócio decolar</title>
+  <meta name="description" content="Consultoria de RH especialista no mercado contábil. Conectamos os verdadeiros talentos aos melhores escritórios de contabilidade do Brasil. Você só paga na contratação efetiva." />
+  <meta property="og:title" content="RecrutyJet — Recrutamento & Seleção para o mercado contábil" />
+  <meta property="og:description" content="Carreiras que decolam. Escritórios que prosperam. Recrutamento humanizado, estratégico e com custo apenas na contratação efetiva." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2300529A'/%3E%3Cpath d='M22 58 78 30 52 64 46 54z' fill='%23A7CF48'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="RecrutyJet — Início">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="23" class="logo__circle"/>
+            <path d="M10 28.5 38 14 25 31l-3-5z" class="logo__jet"/>
+          </svg>
+        </span>
+        <span class="logo__text">Recruty<strong>Jet</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#servicos" class="nav__link">Serviços</a>
+        <a href="#processo" class="nav__link">Processo</a>
+        <a href="#candidatos" class="nav__link">Para Candidatos</a>
+        <a href="#depoimentos" class="nav__link">Clientes</a>
+        <a href="#contato" class="btn btn--primary btn--sm nav__cta">Peça seu orçamento</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__glow hero__glow--green"></div>
+      <div class="hero__glow hero__glow--blue"></div>
+      <svg class="hero__trail" viewBox="0 0 1440 700" fill="none" preserveAspectRatio="xMidYMid slice">
+        <path class="trail-path" d="M-60 620 C 300 560, 520 380, 760 300 S 1200 160, 1520 60" stroke="url(#trailGrad)" stroke-width="2" stroke-dasharray="10 14"/>
+        <defs>
+          <linearGradient id="trailGrad" x1="0" y1="700" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#A7CF48" stop-opacity="0"/>
+            <stop offset=".55" stop-color="#A7CF48" stop-opacity=".65"/>
+            <stop offset="1" stop-color="#A7CF48" stop-opacity=".9"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <svg class="hero__jet" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M4 40 60 12 36 46l-8-9z" fill="#A7CF48"/>
+        <path d="M28 37l8 9-2 6-9-12z" fill="#8db83a"/>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content reveal">
+        <span class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Consultoria de RH especialista no mercado contábil
+        </span>
+
+        <h1 class="hero__title">
+          O talento certo faz<br>
+          qualquer negócio <span class="highlight">decolar<svg class="highlight__stroke" viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 60 3, 160 3, 217 8" stroke="#A7CF48" stroke-width="5" stroke-linecap="round" fill="none"/></svg></span>
+        </h1>
+
+        <p class="hero__lead">
+          Somos a ponte entre os verdadeiros talentos e os melhores escritórios de
+          contabilidade do Brasil. Recrutamento humanizado, estratégico — e você
+          <strong>só paga na contratação efetiva</strong>.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#contato" class="btn btn--primary btn--lg">
+            Quero contratar talentos
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#candidatos" class="btn btn--ghost btn--lg">Quero uma oportunidade</a>
+        </div>
+
+        <ul class="hero__stats" aria-label="Nossos números">
+          <li>
+            <span class="stat__number" data-count="500">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Profissionais conectados</span>
+          </li>
+          <li class="stat__divider" aria-hidden="true"></li>
+          <li>
+            <span class="stat__number" data-count="98">0</span><span class="stat__plus">%</span>
+            <span class="stat__label">De assertividade nas contratações</span>
+          </li>
+          <li class="stat__divider" aria-hidden="true"></li>
+          <li>
+            <span class="stat__number" data-count="15">0</span><span class="stat__plus">dias</span>
+            <span class="stat__label">Tempo médio para o candidato ideal</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero__card reveal reveal--delay-2" aria-hidden="true">
+        <div class="mock-card mock-card--main">
+          <div class="mock-card__header">
+            <span class="mock-avatar">AC</span>
+            <div>
+              <strong>Analista Contábil Sênior</strong>
+              <small>Fit cultural: excelente</small>
+            </div>
+            <span class="mock-badge">Aprovado ✓</span>
+          </div>
+          <div class="mock-bar"><i style="--w:96%"></i><em>Competência técnica</em></div>
+          <div class="mock-bar"><i style="--w:92%"></i><em>Fit cultural</em></div>
+          <div class="mock-bar"><i style="--w:89%"></i><em>Testes práticos</em></div>
+        </div>
+        <div class="mock-card mock-card--float-1">
+          <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="#A7CF48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Entrevista com gestor<br><strong>agendada</strong></span>
+        </div>
+        <div class="mock-card mock-card--float-2">
+          <span class="mock-pulse"></span>
+          <span><strong>3 talentos</strong> prontos<br>para embarcar</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ══════════════ FAIXA DE CONFIANÇA ══════════════ -->
+  <section class="trust">
+    <div class="container">
+      <p class="trust__label reveal">Escritórios de contabilidade e empresas de todo o Brasil já embarcaram</p>
+      <div class="trust__logos reveal reveal--delay-1" role="list">
+        <span role="listitem" class="trust__logo">SITCON</span>
+        <span role="listitem" class="trust__logo">Contábil<em>Prime</em></span>
+        <span role="listitem" class="trust__logo">NEXO<em>Contadores</em></span>
+        <span role="listitem" class="trust__logo">Alfa<em>Assessoria</em></span>
+        <span role="listitem" class="trust__logo">Vetor<em>Contábil</em></span>
+        <span role="listitem" class="trust__logo">Somar<em>+</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SOBRE / DIFERENCIAIS ══════════════ -->
+  <section class="section about" id="sobre">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow"><span class="eyebrow__dot"></span>Por que a RecrutyJet</span>
+        <h2 class="section__title">Vamos muito além de<br>um envio de currículos</h2>
+        <p class="section__lead">
+          Nascemos com uma missão clara: conectar os verdadeiros talentos aos melhores
+          escritórios de contabilidade do Brasil. Entendemos as dores do seu dia a dia
+          porque falamos a língua do mercado contábil.
+        </p>
+      </div>
+
+      <div class="about__grid">
+        <article class="feature reveal">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Processo 100% humanizado</h3>
+          <p>Cada etapa — do alinhamento do perfil à entrevista com o gestor — é conduzida por gente que escuta, entende e entrega com precisão.</p>
+        </article>
+
+        <article class="feature reveal reveal--delay-1">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 17V9m3 8V5m3 12v-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Especialistas no mercado contábil</h3>
+          <p>Não somos generalistas. Conhecemos as rotinas, os sistemas e as competências que um escritório contábil de alta performance exige.</p>
+        </article>
+
+        <article class="feature reveal reveal--delay-2">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19c.6-3 2.8-4.5 5.5-4.5S13.9 16 14.5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m15.5 8.5 1.8 1.8 3.2-3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Fit cultural garantido</h3>
+          <p>Testes práticos, provas de conhecimento e entrevistas aprofundadas identificam a competência técnica <em>e</em> a sintonia com a cultura do seu escritório.</p>
+        </article>
+
+        <article class="feature feature--accent reveal reveal--delay-3">
+          <div class="feature__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M7 8.5C7 6.6 9.2 5.5 12 5.5s5 1.1 5 3-2.2 3-5 3-5 1.1-5 3 2.2 3 5 3 5-1.1 5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Você só paga quando contrata</h3>
+          <p>Nosso modelo de sucesso tem custo baseado na contratação efetiva. É a nossa confiança em entregar o profissional certo — sem risco para você.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SERVIÇOS ══════════════ -->
+  <section class="section services" id="servicos">
+    <div class="container">
+      <div class="section__head section__head--light reveal">
+        <span class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Nossos serviços</span>
+        <h2 class="section__title">Um ecossistema completo de RH<br>para o seu escritório</h2>
+        <p class="section__lead">
+          Do recrutamento à gestão de pessoas: tudo o que o seu escritório contábil
+          precisa para crescer com o time certo, no lugar certo.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m15 15 5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m8 10 1.5 1.5L12.5 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Recrutamento &amp; Seleção</h3>
+          <p>O talento certo, com o fit certo, no tempo certo — triagem, testes e entrevistas aprofundadas.</p>
+          <span class="service__tag">Carro-chefe</span>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16M8 15l3-3 2.5 2.5L18 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="10" r="1.4" fill="currentColor"/></svg>
+          <h3>Gestão de Indicadores — KPIs</h3>
+          <p>Painéis e apresentação de indicadores que transformam dados do RH em decisões de crescimento.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 20V9m5 11V4m5 16v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h3>Cargos &amp; Salários</h3>
+          <p>Estruturas claras de carreira e remuneração para atrair, valorizar e reter os melhores profissionais.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4 7.2 17.9l.9-5.4L4.2 8.7l5.4-.8L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <h3>Avaliação de Desempenho</h3>
+          <p>Ciclos de avaliação que revelam potenciais, corrigem rotas e aceleram a evolução do time.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 14h3m2 0h3M8 17h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h3>Mapeamento de Fluxo de Trabalho</h3>
+          <p>Gestão do fluxo escritório ⇄ cliente: processos mapeados, gargalos eliminados, produtividade em alta.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Gestão de Ponto Eletrônico</h3>
+          <p>Controle de jornada descomplicado, em conformidade com a legislação e sem dor de cabeça.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6.5v5c0 4.5 3.4 7.6 8 9.5 4.6-1.9 8-5 8-9.5v-5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 11.5 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Consultoria &amp; Auditoria de DP</h3>
+          <p>Departamento Pessoal auditado, seguro e eficiente — riscos trabalhistas sob controle.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12h2l1-1.8 1.5 3 1-1.2h1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Pesquisa de Clima</h3>
+          <p>Escute o seu time antes que o mercado escute. Diagnósticos que fortalecem o engajamento.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3 12h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h3>Gestão de Benefícios</h3>
+          <p>Pacotes de benefícios inteligentes que cabem no orçamento e encantam o colaborador.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 11 12 4l9 7M5.5 9.5V20h13V9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.8 20v-4.5a2.2 2.2 0 0 1 4.4 0V20" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <h3>Gestão de Empregados Domésticos</h3>
+          <p>Da admissão ao eSocial: gestão completa e sem burocracia para empregadores domésticos.</p>
+        </article>
+
+        <article class="service reveal">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 10.5h7m-7 3.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <h3>Cultura de Feedbacks</h3>
+          <p>Rituais de feedback estruturados que transformam conversas em crescimento contínuo.</p>
+        </article>
+
+        <article class="service service--cta reveal">
+          <h3>Não encontrou o que precisa?</h3>
+          <p>Cada escritório é único. Vamos desenhar juntos a solução de RH ideal para o seu momento.</p>
+          <a href="#contato" class="btn btn--primary">Falar com um especialista</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PROCESSO ══════════════ -->
+  <section class="section process" id="processo">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow"><span class="eyebrow__dot"></span>Plano de voo</span>
+        <h2 class="section__title">Da decolagem ao pouso perfeito:<br>nosso processo em 5 etapas</h2>
+        <p class="section__lead">
+          Um método preciso e transparente, desenhado para agilizar seus processos
+          e garantir a qualidade de cada contratação.
+        </p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__step reveal">
+          <span class="timeline__num">01</span>
+          <div>
+            <h3>Alinhamento de perfil</h3>
+            <p>Mergulhamos na sua necessidade: cultura, rotina, competências e expectativas. A vaga certa começa com a pergunta certa.</p>
+          </div>
+        </li>
+        <li class="timeline__step reveal reveal--delay-1">
+          <span class="timeline__num">02</span>
+          <div>
+            <h3>Triagem estratégica</h3>
+            <p>Currículos analisados por quem entende de contabilidade — só seguem os candidatos com real aderência ao perfil.</p>
+          </div>
+        </li>
+        <li class="timeline__step reveal reveal--delay-2">
+          <span class="timeline__num">03</span>
+          <div>
+            <h3>Testes práticos e técnicos</h3>
+            <p>Provas de conhecimento e testes práticos que comprovam, na prática, o que o currículo promete.</p>
+          </div>
+        </li>
+        <li class="timeline__step reveal reveal--delay-3">
+          <span class="timeline__num">04</span>
+          <div>
+            <h3>Entrevistas aprofundadas</h3>
+            <p>Avaliamos competências comportamentais e o fit cultural com o seu escritório — porque talento sem sintonia não voa longe.</p>
+          </div>
+        </li>
+        <li class="timeline__step timeline__step--final reveal reveal--delay-4">
+          <span class="timeline__num">05</span>
+          <div>
+            <h3>Entrevista com o gestor &amp; contratação</h3>
+            <p>Você conhece apenas os finalistas de alta precisão. Aprovado? Só então nosso trabalho é remunerado. <strong>Pouso perfeito.</strong></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ══════════════ MISSÃO / VISÃO / VALORES ══════════════ -->
+  <section class="section mvv">
+    <div class="container">
+      <div class="mvv__grid">
+        <article class="mvv__card reveal">
+          <span class="mvv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg>
+          </span>
+          <h3>Missão</h3>
+          <p>Ser a principal referência nacional em serviços de Recursos Humanos para escritórios de contabilidade, transformando o setor no Brasil por meio de práticas inovadoras e excelência em cada entrega.</p>
+        </article>
+        <article class="mvv__card mvv__card--highlight reveal reveal--delay-1">
+          <span class="mvv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+          </span>
+          <h3>Visão</h3>
+          <p>Unir talentos às empresas, impulsionados por tecnologia e inovação, contribuindo para o desenvolvimento sustentável dos negócios contábeis em todo o país.</p>
+        </article>
+        <article class="mvv__card reveal reveal--delay-2">
+          <span class="mvv__icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+          <h3>Valores</h3>
+          <p>Transparência, responsabilidade social, confidencialidade e qualidade de vida. Buscamos não apenas o sucesso — mas um legado sustentável para o futuro.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PARA CANDIDATOS ══════════════ -->
+  <section class="section candidates" id="candidatos">
+    <div class="candidates__bg" aria-hidden="true">
+      <svg class="candidates__trail" viewBox="0 0 1440 500" fill="none" preserveAspectRatio="xMidYMid slice">
+        <path d="M-40 450 C 360 420, 620 260, 900 190 S 1300 90, 1500 40" stroke="rgba(167,207,72,.35)" stroke-width="2" stroke-dasharray="8 12"/>
+      </svg>
+    </div>
+    <div class="container candidates__inner">
+      <div class="candidates__content reveal">
+        <span class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Para candidatos</span>
+        <h2 class="section__title">Seu talento tem asas.<br>Nós somos a <span class="highlight-light">pista de decolagem</span>.</h2>
+        <p class="section__lead">
+          Você estudou, se preparou e sabe do que é capaz. Falta só a oportunidade certa
+          — e é exatamente isso que fazemos de melhor. Cadastre seu currículo e seja
+          visto pelos melhores escritórios de contabilidade do Brasil.
+        </p>
+        <ul class="candidates__perks">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Vagas exclusivas no mercado contábil — sem concorrer com multidões
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Processo humanizado: aqui você é um talento, não um número
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Feedback de verdade em todas as etapas do processo
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            100% gratuito para candidatos — do início ao embarque
+          </li>
+        </ul>
+        <div class="hero__actions">
+          <a href="mailto:recrutamento@recrutyjet.com.br?subject=Cadastro%20de%20Curr%C3%ADculo%20—%20RecrutyJet&body=Ol%C3%A1!%20Quero%20fazer%20parte%20do%20banco%20de%20talentos%20da%20RecrutyJet.%20Segue%20meu%20curr%C3%ADculo%20em%20anexo." class="btn btn--primary btn--lg">
+            Cadastrar meu currículo
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <p class="candidates__note">“A próxima grande história de carreira pode ser a sua. Embarque.”</p>
+      </div>
+
+      <div class="candidates__panel reveal reveal--delay-2">
+        <blockquote class="quote-card">
+          <svg class="quote-card__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 17c-1.2-1.2-2-2.8-2-4.8C3 8.5 5.6 5.9 9 5l.8 1.7C7.6 7.6 6.4 9 6.2 10.6c.3-.1.6-.2 1-.2 1.8 0 3.2 1.4 3.2 3.3S9 17 7.1 17c-.8 0-1.6-.3-2.1 0Zm9.9 0c-1.2-1.2-2-2.8-2-4.8 0-3.7 2.6-6.3 6-7.2l.8 1.7c-2.2.9-3.4 2.3-3.6 3.9.3-.1.6-.2 1-.2 1.8 0 3.2 1.4 3.2 3.3S18.9 17 17 17c-.8 0-1.5-.3-2.1 0Z" fill="currentColor"/></svg>
+          <p>Fui tratada como pessoa, não como currículo. Em duas semanas eu estava trabalhando no escritório dos meus sonhos.</p>
+          <footer>— Talento conectado pela RecrutyJet<br><small>Analista Fiscal, São Paulo</small></footer>
+        </blockquote>
+        <div class="candidates__stat">
+          <strong>“Você só precisa de <span>um sim</span>.<br>Nós sabemos onde encontrá-lo.”</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ DEPOIMENTOS ══════════════ -->
+  <section class="section testimonials" id="depoimentos">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow"><span class="eyebrow__dot"></span>Quem voa com a gente</span>
+        <h2 class="section__title">Escritórios que contrataram.<br>Carreiras que decolaram.</h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <figure class="testimonial reveal">
+          <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>
+            “A RecrutyJet entendeu nossa cultura antes de enviar qualquer candidato.
+            Contratamos na primeira leva de finalistas — e o profissional está conosco até hoje.”
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" aria-hidden="true">EC</span>
+            <div><strong>Escritório contábil</strong><small>Sócio-diretor · São Paulo, SP</small></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial testimonial--featured reveal reveal--delay-1">
+          <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>
+            “O modelo de pagar apenas na contratação efetiva mudou o jogo. Zero risco,
+            processo ágil e candidatos com fit real. Recrutamento como deveria ser.”
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" aria-hidden="true">CP</span>
+            <div><strong>Contabilidade digital</strong><small>CEO · Belo Horizonte, MG</small></div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial reveal reveal--delay-2">
+          <div class="testimonial__stars" aria-label="5 estrelas">★★★★★</div>
+          <blockquote>
+            “Além do recrutamento, estruturaram nosso plano de cargos e salários.
+            A rotatividade caiu e o time nunca esteve tão engajado.”
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__avatar" aria-hidden="true">AA</span>
+            <div><strong>Assessoria contábil</strong><small>Gerente de RH · Curitiba, PR</small></div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CTA FINAL ══════════════ -->
+  <section class="section cta" id="contato">
+    <div class="container">
+      <div class="cta__card reveal">
+        <div class="cta__bg" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" class="cta__jet"><path d="M4 40 60 12 36 46l-8-9z" fill="rgba(255,255,255,.12)"/></svg>
+        </div>
+        <div class="cta__content">
+          <h2>Pronto para a decolagem?</h2>
+          <p>
+            Peça hoje o seu <strong>orçamento personalizado</strong> e foque no que importa:
+            o crescimento do seu escritório. A gente cuida das pessoas que vão te levar lá.
+          </p>
+          <div class="cta__actions">
+            <a href="https://wa.me/5511964937605?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20personalizado%20da%20RecrutyJet." target="_blank" rel="noopener" class="btn btn--white btn--lg">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.4.1-.6l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.2 2.2-.2 4a12.2 12.2 0 0 0 4.6 4.3c1.8.8 2.5.9 3.4.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.2-.2-.2-.7-.4Z"/></svg>
+              Chamar no WhatsApp
+            </a>
+            <a href="mailto:recrutamento@recrutyjet.com.br?subject=Or%C3%A7amento%20personalizado%20—%20RecrutyJet" class="btn btn--outline-white btn--lg">
+              recrutamento@recrutyjet.com.br
+            </a>
+            <a href="abra-sua-vaga.html" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+              Abra sua vaga
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <p class="cta__footnote">Resposta em até 1 dia útil · Sem compromisso · Você só paga na contratação efetiva</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="23" class="logo__circle"/>
+              <path d="M10 28.5 38 14 25 31l-3-5z" class="logo__jet"/>
+            </svg>
+          </span>
+          <span class="logo__text">Recruty<strong>Jet</strong></span>
+        </a>
+        <p>Consultoria de Recursos Humanos especialista no mercado contábil. Construindo pontes entre o talento certo e a oportunidade ideal.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Mapa do site">
+        <h4>Navegação</h4>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Nosso processo</a>
+        <a href="#candidatos">Para candidatos</a>
+        <a href="#depoimentos">Clientes</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Serviços em destaque</h4>
+        <a href="#servicos">Recrutamento &amp; Seleção</a>
+        <a href="#servicos">Cargos &amp; Salários</a>
+        <a href="#servicos">Consultoria &amp; Auditoria DP</a>
+        <a href="#servicos">Pesquisa de Clima</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <a href="mailto:recrutamento@recrutyjet.com.br">recrutamento@recrutyjet.com.br</a>
+        <a href="https://wa.me/5511964937605" target="_blank" rel="noopener">(11) 96493-7605</a>
+        <a href="https://www.instagram.com/recrutyjet" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/company/recrutyjet" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> RecrutyJet Consultoria de Recursos Humanos. Todos os direitos reservados.</p>
+      <p class="footer__tagline">Carreiras que decolam. Escritórios que prosperam. ✈</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/5511964937605?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20RecrutyJet." target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.4.1-.6l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.2 2.2-.2 4a12.2 12.2 0 0 0 4.6 4.3c1.8.8 2.5.9 3.4.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.2-.2-.2-.7-.4Z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

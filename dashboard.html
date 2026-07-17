@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Torre de Controle — RecrutyJet Gestão</title>
+  <meta name="description" content="Central de gestão e inteligência das aberturas de vagas RecrutyJet — demonstração." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23A7CF48'/%3E%3Cpath d='M22 58 78 30 52 64 46 54z' fill='%2300529A'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ═══════════ TOPO ═══════════ -->
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="topbar__mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <circle cx="24" cy="24" r="23" fill="#A7CF48"/>
+          <path d="M10 28.5 38 14 25 31l-3-5z" fill="#06253F"/>
+        </svg>
+      </span>
+      <div>
+        <strong>Recruty<em>Jet</em> Gestão</strong>
+        <small>Torre de Controle · Aberturas de Vagas</small>
+      </div>
+    </div>
+
+    <div class="topbar__right">
+      <span class="badge-demo" title="Dados fictícios gerados para demonstração">● Demonstração — dados fictícios</span>
+      <div class="topbar__user" aria-hidden="true">
+        <span class="topbar__avatar">RJ</span>
+        <div><strong>Equipe RecrutyJet</strong><small>recrutamento@recrutyjet.com.br</small></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="board">
+
+    <!-- ═══════════ FILTROS ═══════════ -->
+    <section class="filters" aria-label="Filtros">
+      <div class="filters__period" role="group" aria-label="Período">
+        <button class="chip" data-period="90">90 dias</button>
+        <button class="chip" data-period="180">6 meses</button>
+        <button class="chip is-active" data-period="365">12 meses</button>
+      </div>
+
+      <div class="dd" id="ddRamo"></div>
+      <div class="dd" id="ddStatus"></div>
+      <div class="dd" id="ddForma"></div>
+      <label class="filters__search">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="fBusca" placeholder="Buscar cargo ou empresa…" />
+      </label>
+      <button class="filters__reset" id="fReset" title="Limpar filtros">Limpar</button>
+      <span class="filters__count" id="fCount" aria-live="polite"></span>
+    </section>
+
+    <!-- ═══════════ KPIs ═══════════ -->
+    <section class="kpis" id="kpis" aria-label="Indicadores-chave"></section>
+
+    <!-- ═══════════ GRÁFICOS ═══════════ -->
+    <section class="grid">
+
+      <article class="card card--wide">
+        <header class="card__head">
+          <div>
+            <h2>Fichas recebidas × vagas fechadas</h2>
+            <p>Evolução mensal das aberturas de vaga e dos fechamentos</p>
+          </div>
+          <div class="legend" id="legendFluxo"></div>
+        </header>
+        <div class="card__body" id="chartFluxo"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Pipeline de recrutamento</h2>
+            <p>Conversão entre as etapas do funil</p>
+          </div>
+        </header>
+        <div class="card__body" id="chartFunil"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Status das vagas</h2>
+            <p>Situação atual da carteira</p>
+          </div>
+        </header>
+        <div class="card__body card__body--center" id="chartStatus"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Vagas por ramo de atividade</h2>
+            <p>De onde vêm as solicitações</p>
+          </div>
+        </header>
+        <div class="card__body" id="chartRamo"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Cargos mais solicitados</h2>
+            <p>Top 7 posições no período</p>
+          </div>
+        </header>
+        <div class="card__body" id="chartCargos"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Sistemas mais exigidos</h2>
+            <p>Softwares contábeis pedidos nas fichas</p>
+          </div>
+        </header>
+        <div class="card__body" id="chartSistemas"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Faixa salarial das vagas</h2>
+            <p>Distribuição dos salários ofertados</p>
+          </div>
+        </header>
+        <div class="card__body" id="chartSalario"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Forma de trabalho</h2>
+            <p>Modelo ofertado nas vagas</p>
+          </div>
+        </header>
+        <div class="card__body card__body--center" id="chartForma"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__head">
+          <div>
+            <h2>Vínculo</h2>
+            <p>CLT × PJ nas solicitações</p>
+          </div>
+        </header>
+        <div class="card__body card__body--center" id="chartVinculo"></div>
+      </article>
+
+      <!-- ═══════════ TABELA ═══════════ -->
+      <article class="card card--full">
+        <header class="card__head">
+          <div>
+            <h2>Fichas recebidas</h2>
+            <p>Detalhe das solicitações de abertura de vaga no período filtrado</p>
+          </div>
+          <span class="card__meta" id="tableMeta"></span>
+        </header>
+        <div class="table-wrap">
+          <table class="fichas" id="tabelaFichas">
+            <thead>
+              <tr>
+                <th data-sort="data" class="is-sorted-desc">Recebida em <i></i></th>
+                <th data-sort="empresa">Empresa <i></i></th>
+                <th data-sort="cargo">Cargo <i></i></th>
+                <th data-sort="ramo">Ramo <i></i></th>
+                <th data-sort="salario" class="num">Salário <i></i></th>
+                <th data-sort="forma">Forma <i></i></th>
+                <th data-sort="status">Status <i></i></th>
+                <th data-sort="honorario" class="num">Honorário est. <i></i></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <footer class="table-foot">
+          <button class="btn-more" id="btnMore">Mostrar mais fichas</button>
+        </footer>
+      </article>
+    </section>
+
+    <footer class="board__foot">
+      <p>RecrutyJet Gestão · página de demonstração — todos os dados exibidos são fictícios, gerados apenas para apresentação do sistema.</p>
+    </footer>
+  </main>
+
+  <!-- tooltip único, reposicionado por JS -->
+  <div class="tooltip" id="tooltip" role="status" aria-hidden="true"></div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

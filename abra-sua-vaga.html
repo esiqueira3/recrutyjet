@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abra sua vaga — RecrutyJet</title>
+  <meta name="description" content="Abra sua vaga com a RecrutyJet: preencha o briefing completo e comece hoje a buscar o talento certo para o seu escritório. Você só paga na contratação efetiva." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2300529A'/%3E%3Cpath d='M22 58 78 30 52 64 46 54z' fill='%23A7CF48'/%3E%3C/svg%3E" />
+</head>
+<body class="form-page">
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header class="header is-scrolled" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="RecrutyJet — Início">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="23" class="logo__circle"/>
+            <path d="M10 28.5 38 14 25 31l-3-5z" class="logo__jet"/>
+          </svg>
+        </span>
+        <span class="logo__text">Recruty<strong>Jet</strong></span>
+      </a>
+      <a href="index.html" class="btn btn--ghost btn--sm">
+        <svg viewBox="0 0 24 24" fill="none" style="transform:rotate(180deg)"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Voltar ao site
+      </a>
+    </div>
+  </header>
+
+  <!-- ══════════════ HERO DO FORMULÁRIO ══════════════ -->
+  <section class="form-hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__glow hero__glow--green"></div>
+      <div class="hero__glow hero__glow--blue"></div>
+    </div>
+    <div class="container form-hero__inner">
+      <span class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Prestação de Serviço — Recrutamento &amp; Seleção</span>
+      <h1>Abra sua vaga.<br>Encontre o seu <span class="highlight-light">talento</span>.</h1>
+      <p>
+        Este briefing reúne todas as informações necessárias para a abertura do seu processo
+        seletivo. Em média, <strong>10 dias</strong> após a abertura já começamos a apresentar
+        candidatos rigorosamente validados — e você só paga na contratação efetiva.
+      </p>
+      <p class="form-hero__lgpd">
+        🔒 Suas informações não serão divulgadas nem vendidas a terceiros. Tratamos todos os dados
+        em conformidade com a <strong>LGPD</strong> (Lei nº 13.709/2018) e com o nosso
+        <a href="https://drive.google.com/file/d/14zKzbAA4-zw8qCZyOJ5bHk00ntqibarS/view?usp=sharing" target="_blank" rel="noopener">contrato de prestação de serviço</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════════ WIZARD ══════════════ -->
+  <main class="form-main">
+    <div class="container form-container">
+
+      <!-- Progresso: plano de voo -->
+      <nav class="flight-progress" aria-label="Progresso do formulário">
+        <div class="flight-progress__track" aria-hidden="true">
+          <div class="flight-progress__done" id="progressDone"></div>
+          <svg class="flight-progress__jet" id="progressJet" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 40 60 12 36 46l-8-9z" fill="#A7CF48"/><path d="M28 37l8 9-2 6-9-12z" fill="#8db83a"/>
+          </svg>
+        </div>
+        <ol class="flight-progress__steps">
+          <li class="is-active" data-step-label="1"><span>1</span>Sua empresa</li>
+          <li data-step-label="2"><span>2</span>A vaga</li>
+          <li data-step-label="3"><span>3</span>Perfil do candidato</li>
+          <li data-step-label="4"><span>4</span>Termos &amp; decolagem</li>
+        </ol>
+      </nav>
+
+      <form id="vagaForm" class="vaga-form" novalidate>
+
+        <!-- ═══════ ETAPA 1 — SUA EMPRESA ═══════ -->
+        <fieldset class="step is-active" data-step="1">
+          <legend class="step__title">Vamos nos conhecer</legend>
+          <p class="step__lead">Conte quem é a sua empresa e quem conduzirá o processo com a gente.</p>
+
+          <div class="field">
+            <label for="email">E-mail corporativo <b>*</b></label>
+            <input type="email" id="email" name="E-mail" required autocomplete="email" placeholder="voce@suaempresa.com.br" />
+            <small class="field__error">Informe um e-mail válido.</small>
+          </div>
+
+          <div class="field">
+            <label for="razaoSocial">Informe a sua Razão Social e CNPJ <b>*</b></label>
+            <p class="field__hint">Caso queira o faturamento em outro CNPJ, informe aqui, por favor.</p>
+            <textarea id="razaoSocial" name="Razão Social e CNPJ" rows="2" required placeholder="Razão Social LTDA — 00.000.000/0001-00"></textarea>
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field">
+            <label for="solicitante">Qual é o nome e empresa do solicitante? <b>*</b></label>
+            <input type="text" id="solicitante" name="Solicitante" required placeholder="Maria Silva — Contábil Exemplo" />
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field">
+            <label for="responsavel">Profissional responsável pelos processos seletivos com a RecrutyJet <b>*</b></label>
+            <p class="field__hint">Nome completo, telefone e e-mail corporativo.</p>
+            <textarea id="responsavel" name="Responsável pelos processos" rows="2" required placeholder="João Souza — (11) 90000-0000 — joao@suaempresa.com.br"></textarea>
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field" data-group="Ramo de Atividade" data-required>
+            <span class="field__label">Qual o seu ramo de atividade? <b>*</b></span>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="ramo" value="Escritório de Contabilidade"><i></i>Escritório de Contabilidade</label>
+              <label class="choice"><input type="radio" name="ramo" value="Indústria"><i></i>Indústria</label>
+              <label class="choice"><input type="radio" name="ramo" value="Serviço"><i></i>Serviço</label>
+              <label class="choice"><input type="radio" name="ramo" value="Terceiro setor"><i></i>Terceiro setor</label>
+              <label class="choice"><input type="radio" name="ramo" value="Informática"><i></i>Informática</label>
+              <label class="choice"><input type="radio" name="ramo" value="Construção Civil"><i></i>Construção Civil</label>
+              <label class="choice"><input type="radio" name="ramo" value="E-commerce"><i></i>E-commerce</label>
+              <label class="choice choice--other"><input type="radio" name="ramo" value="__outro__"><i></i>Outro:
+                <input type="text" class="choice__other-input" name="ramo_outro" placeholder="qual?" aria-label="Outro ramo de atividade" />
+              </label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field" data-group="Quantidade de colaboradores" data-required>
+            <span class="field__label">Quantidade de colaboradores na empresa? <b>*</b></span>
+            <div class="choices choices--pills">
+              <label class="choice"><input type="radio" name="colaboradores" value="0 a 10 colaboradores"><i></i>0 a 10</label>
+              <label class="choice"><input type="radio" name="colaboradores" value="10 a 20 colaboradores"><i></i>10 a 20</label>
+              <label class="choice"><input type="radio" name="colaboradores" value="20 a 30 colaboradores"><i></i>20 a 30</label>
+              <label class="choice"><input type="radio" name="colaboradores" value="30 a 50 colaboradores"><i></i>30 a 50</label>
+              <label class="choice"><input type="radio" name="colaboradores" value="+50 colaboradores"><i></i>+50 colaboradores</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+        </fieldset>
+
+        <!-- ═══════ ETAPA 2 — A VAGA ═══════ -->
+        <fieldset class="step" data-step="2">
+          <legend class="step__title">Sobre a vaga</legend>
+          <p class="step__lead">Quanto mais detalhes, mais rápido encontramos o talento com fit perfeito.</p>
+
+          <div class="field">
+            <label for="cargo">Qual é o nome do cargo que vamos buscar? <b>*</b></label>
+            <p class="field__hint">Exemplos: Analista Fiscal — JR · Analista Contábil — PL · Analista de DP — SR</p>
+            <input type="text" id="cargo" name="Cargo" required placeholder="Analista Contábil — PL" />
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field field--half">
+            <label for="salario">Qual o salário de contratação? <b>*</b></label>
+            <p class="field__hint">Caso tenha uma faixa salarial, informe (ex.: de R$ 3.000,00 até R$ 4.500,00).</p>
+            <input type="text" id="salario" name="Salário" required placeholder="R$ 3.500,00" />
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field field--half">
+            <label for="variavel">Tem remuneração variável? <b>*</b></label>
+            <p class="field__hint">Comissão, prêmio ou gratificação — será base de cálculo do nosso honorário.</p>
+            <input type="text" id="variavel" name="Remuneração variável" required placeholder="Ex.: prêmio trimestral de R$ 500,00 / não há" />
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field">
+            <label for="horario">Descreva o horário de trabalho <b>*</b></label>
+            <p class="field__hint">Exemplo: segunda a quinta das 8h às 18h e sexta das 8h às 17h.</p>
+            <textarea id="horario" name="Horário de trabalho" rows="2" required placeholder="Segunda a sexta, das 8h às 18h"></textarea>
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field" data-group="Forma de trabalho" data-required>
+            <span class="field__label">Qual é a forma de trabalho? <b>*</b></span>
+            <div class="choices choices--pills">
+              <label class="choice"><input type="radio" name="formaTrabalho" value="Híbrido"><i></i>Híbrido</label>
+              <label class="choice"><input type="radio" name="formaTrabalho" value="100% Presencial"><i></i>100% Presencial</label>
+              <label class="choice"><input type="radio" name="formaTrabalho" value="100% Remoto"><i></i>100% Remoto</label>
+              <label class="choice choice--other"><input type="radio" name="formaTrabalho" value="__outro__"><i></i>Outro:
+                <input type="text" class="choice__other-input" name="formaTrabalho_outro" placeholder="qual?" aria-label="Outra forma de trabalho" />
+              </label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field">
+            <label for="beneficios">Quais benefícios vocês oferecem? <b>*</b></label>
+            <details class="field__details">
+              <summary>Ver exemplos do que informar</summary>
+              <ul>
+                <li>Vale Transporte;</li>
+                <li>Vale Refeição (valor diário);</li>
+                <li>Assistência Médica (operadora e se tem custo para o empregado);</li>
+                <li>Assistência Odontológica (operadora e se tem custo para o empregado);</li>
+                <li>Auxílio Educação (valor de reembolso e qual tipo de curso é aprovado);</li>
+                <li>Ajuda de custo com idioma (quais idiomas e valor do reembolso);</li>
+                <li>Gympass;</li>
+                <li>Day Off (folga no aniversário);</li>
+                <li>Massagem na empresa;</li>
+                <li>Ajuda de custo para treinamento (na área de atuação, dentro do escritório).</li>
+              </ul>
+              <p>Caso tenha mais benefícios, adicione juntamente com as regras e valores.</p>
+            </details>
+            <textarea id="beneficios" name="Benefícios" rows="4" required placeholder="VT; VR de R$ 30,00/dia; Plano de saúde Amil sem custo; Day off no aniversário…"></textarea>
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+        </fieldset>
+
+        <!-- ═══════ ETAPA 3 — PERFIL DO CANDIDATO ═══════ -->
+        <fieldset class="step" data-step="3">
+          <legend class="step__title">O perfil ideal</legend>
+          <p class="step__lead">Desenhe com a gente o retrato do talento que fará a diferença no seu time.</p>
+
+          <div class="field" data-group="Tipo de vínculo" data-required>
+            <span class="field__label">Tipo de vínculo <b>*</b></span>
+            <div class="choices choices--pills">
+              <label class="choice"><input type="radio" name="vinculo" value="CLT"><i></i>CLT</label>
+              <label class="choice"><input type="radio" name="vinculo" value="PJ"><i></i>PJ</label>
+              <label class="choice choice--other"><input type="radio" name="vinculo" value="__outro__"><i></i>Outro:
+                <input type="text" class="choice__other-input" name="vinculo_outro" placeholder="qual?" aria-label="Outro tipo de vínculo" />
+              </label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--half">
+            <label for="idade">Idade média <b>*</b></label>
+            <p class="field__hint">Exemplo: mínimo 18 anos e máximo 60 anos.</p>
+            <input type="text" id="idade" name="Idade média" required placeholder="De 18 a 60 anos" />
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field field--half" data-group="Sexo/Gênero" data-required>
+            <span class="field__label">Sexo/Gênero <b>*</b></span>
+            <div class="choices choices--pills">
+              <label class="choice"><input type="radio" name="genero" value="Masculino"><i></i>Masculino</label>
+              <label class="choice"><input type="radio" name="genero" value="Feminino"><i></i>Feminino</label>
+              <label class="choice"><input type="radio" name="genero" value="Ambos"><i></i>Ambos</label>
+              <label class="choice choice--other"><input type="radio" name="genero" value="__outro__"><i></i>Outro:
+                <input type="text" class="choice__other-input" name="genero_outro" placeholder="especifique" aria-label="Outro gênero" />
+              </label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field">
+            <label for="formacao">Escolaridade e formação <b>*</b></label>
+            <p class="field__hint">Ensino Médio ou Superior; curso/formação; informe a obrigatoriedade de registro em órgão de classe (ex.: CRC para contadores).</p>
+            <textarea id="formacao" name="Escolaridade e formação" rows="2" required placeholder="Superior completo em Ciências Contábeis, CRC ativo obrigatório"></textarea>
+            <small class="field__error">Este campo é obrigatório.</small>
+          </div>
+
+          <div class="field" data-group="Sistema do Escritório" data-required data-type="checkbox">
+            <span class="field__label">Sistema do escritório <b>*</b></span>
+            <p class="field__hint">Selecione todos os sistemas que o profissional irá utilizar.</p>
+            <div class="choices choices--grid">
+              <label class="choice"><input type="checkbox" name="sistemas" value="Cuca Fresca"><i></i>Cuca Fresca</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Cordilheira"><i></i>Cordilheira</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="EBS"><i></i>EBS</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Fator RHWeb"><i></i>Fator RHWeb</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Microsiga"><i></i>Microsiga</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Datasul"><i></i>Datasul</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="RM Labore"><i></i>RM Labore</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Protheus"><i></i>Protheus</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="ADP"><i></i>ADP</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Sênior (Sage)"><i></i>Sênior (Sage)</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Asplan"><i></i>Asplan</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Questor"><i></i>Questor</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Fortes"><i></i>Fortes</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Domínio Sistemas"><i></i>Domínio Sistemas</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Alterdata"><i></i>Alterdata</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Contmatic"><i></i>Contmatic</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Folhamatic"><i></i>Folhamatic</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="SCI Único"><i></i>SCI Único</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Mastermaq"><i></i>Mastermaq</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="WK Radar"><i></i>WK Radar</label>
+              <label class="choice"><input type="checkbox" name="sistemas" value="Prosoft"><i></i>Prosoft</label>
+              <label class="choice choice--other"><input type="checkbox" name="sistemas" value="__outro__"><i></i>Outro:
+                <input type="text" class="choice__other-input" name="sistemas_outro" placeholder="qual?" aria-label="Outro sistema" />
+              </label>
+            </div>
+            <small class="field__error">Selecione pelo menos um sistema.</small>
+          </div>
+        </fieldset>
+
+        <!-- ═══════ ETAPA 4 — TERMOS ═══════ -->
+        <fieldset class="step" data-step="4">
+          <legend class="step__title">Termos &amp; decolagem</legend>
+          <p class="step__lead">Últimos alinhamentos antes de abrirmos oficialmente a sua vaga.</p>
+
+          <div class="field field--terms" data-group="Forma de pagamento" data-required>
+            <span class="field__label">Forma de pagamento do serviço para a RecrutyJet <b>*</b></span>
+            <p class="field__hint">Após o fechamento da oportunidade pelo cliente, a RecrutyJet encaminhará a Nota Fiscal de Serviço com os dados de pagamento via PIX — 36.556.177/0001-16 — que deverá ser quitada até a data pré-definida no corpo da Nota Fiscal.</p>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="pagamento" value="Sim, estou ciente e de acordo"><i></i>Sim, estou ciente e de acordo</label>
+              <label class="choice"><input type="radio" name="pagamento" value="Não concordo"><i></i>Não concordo</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Após a contratação" data-required>
+            <span class="field__label">Após a contratação do candidato <b>*</b></span>
+            <p class="field__hint">Depois que a vaga for fechada pela RecrutyJet, caso o profissional contratado não permaneça na empresa por qualquer motivo e não haja um profissional de backup (conforme cláusula 4.1 do contrato), será cobrado o valor acordado no momento da abertura da vaga. Havendo necessidade de abrir novo processo seletivo, o cliente deverá pagar novamente à RecrutyJet.</p>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="reposicao" value="Sim, estou ciente e de acordo"><i></i>Sim, estou ciente e de acordo</label>
+              <label class="choice"><input type="radio" name="reposicao" value="Não concordo"><i></i>Não concordo</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Prazo médio" data-required>
+            <span class="field__label">Prazo médio de apresentação de candidatos <b>*</b></span>
+            <p class="field__hint">Nossa jornada de recrutamento e seleção tem uma média de 10 dias para começarmos a apresentar os candidatos aderentes à sua oportunidade. Todos os candidatos são rigorosamente analisados e validados conforme a necessidade de cada cliente — somente após as validações encaminhamos para o cliente realizar as entrevistas.</p>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="prazo" value="Sim, estou ciente deste prazo"><i></i>Sim, estou ciente deste prazo</label>
+              <label class="choice"><input type="radio" name="prazo" value="Não aceito este tempo, quero declinar da prestação de serviço"><i></i>Não aceito este tempo, quero declinar da prestação de serviço</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Sindcont-SP" data-required>
+            <span class="field__label">Seu escritório é associado ao Sindcont-SP? <b>*</b></span>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="sindcont" value="Sim, ativo"><i></i>Sim, ativo</label>
+              <label class="choice"><input type="radio" name="sindcont" value="Sim, inativo"><i></i>Sim, inativo</label>
+              <label class="choice"><input type="radio" name="sindcont" value="Não"><i></i>Não</label>
+              <label class="choice"><input type="radio" name="sindcont" value="Não, mas quero me associar para garantir o desconto de 10% da parceria com a Recrutyjet!"><i></i>Não, mas quero me associar para garantir o desconto de 10% da parceria com a RecrutyJet!</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Taxa de cancelamento" data-required>
+            <span class="field__label">Taxa de cancelamento de vaga <b>*</b></span>
+            <p class="field__hint">Estou ciente de que, a partir de 01/2026, a RecrutyJet cobrará uma taxa fixa de R$ 300,00 (trezentos reais) para o cancelamento de cada vaga aberta em nossa plataforma. Me responsabilizo por comunicar imediatamente a RecrutyJet em caso de contratação utilizando outros serviços de recrutamento e seleção, para não gerarmos falsas expectativas em nossos(as) candidatos(as).</p>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="taxaCancelamento" value="Sim, tenho ciência e concordo com a cobrança"><i></i>Sim, tenho ciência e concordo com a cobrança</label>
+            </div>
+            <small class="field__error">É necessário confirmar a ciência para prosseguir.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Autorização de contato" data-required>
+            <span class="field__label">Você autoriza nosso time a entrar em contato para alinhamento do perfil e necessidades do cargo? <b>*</b></span>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="autorizaContato" value="Sim, aceito que a Recrutyjet faça o nosso processo seletivo e somente receberá no êxito do fechamento da vaga!"><i></i>Sim! Aceito que a RecrutyJet faça o nosso processo seletivo — e somente receberá no êxito do fechamento da vaga</label>
+              <label class="choice"><input type="radio" name="autorizaContato" value="Não aceito"><i></i>Não aceito</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+
+          <div class="field field--terms" data-group="Contrato" data-required>
+            <span class="field__label">Está de acordo com os termos apresentados no contrato? <b>*</b></span>
+            <p class="field__hint"><a href="https://drive.google.com/file/d/14zKzbAA4-zw8qCZyOJ5bHk00ntqibarS/view?usp=sharing" target="_blank" rel="noopener">📄 Clique aqui para visualizar o contrato completo</a></p>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="contrato" value="Sim, li e concordo com o contrato"><i></i>Sim, li e concordo com o contrato</label>
+              <label class="choice"><input type="radio" name="contrato" value="Não, li e não concordo com o contrato"><i></i>Não, li e não concordo com o contrato</label>
+            </div>
+            <small class="field__error">Selecione uma opção.</small>
+          </div>
+        </fieldset>
+
+        <!-- ═══════ SUCESSO ═══════ -->
+        <div class="step step--success" data-step="5" aria-live="polite">
+          <div class="success__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M4 40 60 12 36 46l-8-9z" fill="#A7CF48"/><path d="M28 37l8 9-2 6-9-12z" fill="#8db83a"/></svg>
+          </div>
+          <h2>Vaga pronta para decolar! ✈</h2>
+          <p>
+            Seu briefing foi montado com sucesso. Para concluir o envio, escolha o canal
+            preferido — a mensagem já vai completa, prontinha para nossa equipe:
+          </p>
+          <div class="success__actions">
+            <a href="#" id="sendWhatsApp" target="_blank" rel="noopener" class="btn btn--primary btn--lg">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.4.1-.6l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.2 2.2-.2 4a12.2 12.2 0 0 0 4.6 4.3c1.8.8 2.5.9 3.4.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.2-.2-.2-.7-.4Z"/></svg>
+              Enviar pelo WhatsApp
+            </a>
+            <a href="#" id="sendEmail" class="btn btn--dark btn--lg">Enviar por e-mail</a>
+            <button type="button" id="copyBriefing" class="btn btn--outline btn--lg">Copiar briefing</button>
+          </div>
+          <p class="success__note">Em média, <strong>10 dias</strong> após o alinhamento do perfil já começamos a apresentar candidatos validados. Bem-vindo a bordo! 🛫</p>
+        </div>
+
+        <!-- ═══════ NAVEGAÇÃO ═══════ -->
+        <div class="form-nav" id="formNav">
+          <button type="button" class="btn btn--outline" id="btnPrev" hidden>
+            <svg viewBox="0 0 24 24" fill="none" style="transform:rotate(180deg)"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Voltar
+          </button>
+          <button type="button" class="btn btn--primary btn--lg" id="btnNext">
+            Avançar
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="submit" class="btn btn--primary btn--lg" id="btnSubmit" hidden>
+            Abrir minha vaga
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- ══════════════ FOOTER COMPACTO ══════════════ -->
+  <footer class="footer footer--compact">
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> RecrutyJet Consultoria de Recursos Humanos.</p>
+      <p class="footer__tagline">Carreiras que decolam. Escritórios que prosperam. ✈</p>
+    </div>
+  </footer>
+
+  <script src="js/form.js"></script>
+</body>
+</html>
